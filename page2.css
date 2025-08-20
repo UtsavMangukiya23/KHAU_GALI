@@ -1,0 +1,180 @@
+.main-body {
+    position: relative;
+    max-width: 110rem;
+    max-height: initial;
+    margin: 0px auto;
+  }
+  .options {
+    margin: auto;
+    margin-bottom: 6rem;
+    width: 100%;
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .option {
+    position: relative;
+    width: 100%;
+    -webkit-box-flex: 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+    flex: 1;
+    border-radius: 1.2rem;
+    overflow: hidden;
+    height: 550px;
+  }
+  .info {
+    padding: 1rem 2rem 1.6rem;
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0px;
+    background: white;
+    border: 1px solid rgb(232, 232, 232);
+    border-radius: 0px 0px 1.2rem 1.2rem;
+  }
+  .image {
+    border-radius: 1.2rem;
+    overflow: hidden;
+    position: relative;
+    max-width: 100%;
+    width: 100%;
+    height: 32rem;
+  }
+  .image img {
+    width: 90%;
+    height: 100%;
+    object-fit: cover;
+    transform: none;
+    opacity: 1;
+    will-change: transform, opacity;
+    border-radius: inherit;
+    filter: unset;
+    transition: opacity 0.25s ease 0s, transform 0.25s ease 0s;
+  }
+  .info .title {
+    text-align: left;
+    font-weight: 500;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+  }
+  .heading-2 {
+    font-weight: 500;
+    font-size: 3.6rem;
+  }
+  .heading-6 {
+    font-size: 1.8rem;
+    font-weight: 200;
+  }
+  .image {
+    height: 25rem;
+  }
+  .image img {
+    max-width: 100%;
+  }
+  .pages{
+    color: white;
+    font-size: 20px;
+    height: 50px;
+    width: 100%;
+    /* background-color: red;  */
+    justify-content: center;
+    display: flex;
+    align-items: center; 
+    /* margin-left: 50%; */
+    /* border: 2px solid black; */
+    text-decoration: none;
+  }
+  .font{
+    color: white;
+  }
+  .page3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+    text-decoration: none;
+  }
+  .page4{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page5{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page6{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page7{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page8{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page9{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
+  .page10{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+    color: white;
+    margin-right: 15px;
+    background-color: red;
+    border-radius: 7px;
+  }
